@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jj-fruits-cache-v10';
+const CACHE_NAME = 'jj-fruits-cache-v11';
 
 const PRECACHE_URLS = [
   './',
