@@ -23,7 +23,7 @@ Availability rotates naturally with the harvest calendar:
 - **National Harvest (Orchards Across India):** Apples from Himachal, Pomegranates (Anar) from Nasik, Alphonso Mangoes from Ratnagiri, Kesar Mangoes from Kutch, Pineapples from Vazhakulam.
 - **Imported Exotics (Global Cold-Chain Imports):** Kiwis from New Zealand, Dragon Fruit from Southeast Asia, Apples from America, Oranges from Egypt, Avocados from Tanzania.
 
-## Complete Seasonal Wholesale Fruit Catalog (38 Items)
+## Complete Seasonal Wholesale Fruit Catalog (37 Items)
 Listed on https://jamiatmaljagatram.com/fruits.html (subject to seasonal harvest availability):
 
 - Peach (Aaroo)
@@ -46,7 +46,6 @@ Listed on https://jamiatmaljagatram.com/fruits.html (subject to seasonal harvest
 - Imported Pears (Imp Pears)
 - Juice Berry
 - Dates (Khajur)
-- Muskmelon (Kharbuja)
 - Kinnow (Kinnu)
 - Kiwi
 - Litchi Kela
@@ -72,7 +71,7 @@ Listed on https://jamiatmaljagatram.com/fruits.html (subject to seasonal harvest
 
 ## Key Pages & Resources
 - [Home — Wholesale Produce & Contact](https://jamiatmaljagatram.com/): Produce categories, sourcing overview, heritage, FAQ, contact form, and mandi map.
-- [All Wholesale Fruits Catalog](https://jamiatmaljagatram.com/fruits.html): Searchable, filterable list of all 38 fruits with mandi aliases, varieties, and rate inquiry links.
+- [All Wholesale Fruits Catalog](https://jamiatmaljagatram.com/fruits.html): Searchable, filterable list of all 37 fruits with mandi aliases, varieties, and rate inquiry links.
 - [Premium Alphonso Mango Guide](https://jamiatmaljagatram.com/Mangoes.html): Ripening color scale, storage guidance, cooling ritual, recipes (Classic Aamras, Mango Parfait, Spicy Mango Salsa, Alphonso Shake), and safety promise.
 - [FSSAI Press Release on Ripening of Fruits (PDF)](https://jamiatmaljagatram.com/PressReleaseFruits.pdf): Official March 10, 2023 FSSAI press release prohibiting Calcium Carbide and detailing permitted ethylene ripening.
 - [Artificial Ripening of Fruits Reference (PDF)](https://jamiatmaljagatram.com/ArtificialRipeningFruits.pdf): Supporting PDF document on artificial ripening of fruits.
