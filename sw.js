@@ -1,9 +1,10 @@
-const CACHE_NAME = 'jj-fruits-cache-v7';
+const CACHE_NAME = 'jj-fruits-cache-v8';
 
 const PRECACHE_URLS = [
   './',
   './index.html',
   './fruits.html',
+  './Mangoes.html',
   './manifest.json',
   './favicon.svg',
   './icon-192.png',
