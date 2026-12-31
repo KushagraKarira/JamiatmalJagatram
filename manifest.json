@@ -1,21 +1,40 @@
 {
-  "name": "Jamiatmal Jagatram",
+  "id": "./",
+  "name": "Jamiatmal Jagatram — JJ Fruits",
   "short_name": "JJ Fruits",
-  "start_url": ".",
+  "description": "Premier Wholesale Fruit Partner in Udaipur, Rajasthan. Supplying hotels, restaurants, caterers, juice shops, and retailers daily from New Sabzi Mandi, Savina.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#fafafa",
-  "theme_color": "#3d3d3d",
-  "description": "Premier Fruit & Vegetable Wholesaler in Udaipur, Rajasthan.",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "background_color": "#FAF7F2",
+  "theme_color": "#13382C",
+  "categories": ["business", "food", "shopping"],
   "icons": [
     {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

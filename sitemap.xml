@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jamiatmaljagatram.com/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/assets/hero.jpg</image:loc>
+      <image:title>Fresh wholesale fruits at Jamiatmal Jagatram in Udaipur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/assets/local-gems.jpg</image:loc>
+      <image:title>Local seasonal produce from farms around Udaipur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/assets/national-harvest.jpg</image:loc>
+      <image:title>National harvest fruits sourced from orchards across India</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/assets/imported-exotics.jpg</image:loc>
+      <image:title>Imported exotic fruits from global origins</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jamiatmaljagatram.com/fruits.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/Apples.jpg</image:loc>
+      <image:title>Himachal apples stocked by Jamiatmal Jagatram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/IMPApples.jpg</image:loc>
+      <image:title>Imported apples stocked by Jamiatmal Jagatram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/Chiko.jpg</image:loc>
+      <image:title>Fresh sapota (cheeku) stocked by Jamiatmal Jagatram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/Mosambi.jpg</image:loc>
+      <image:title>Sweet lime (mosambi) wholesale supply</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/Strawberry.jpg</image:loc>
+      <image:title>Fresh local strawberries in Udaipur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/20250626_192846.jpg</image:loc>
+      <image:title>Fresh plums (alucha) stocked by Jamiatmal Jagatram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/20250719_082100.jpg</image:loc>
+      <image:title>Fresh custard apple (sitafal) crates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jamiatmaljagatram.com/Mangoes.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://jamiatmaljagatram.com/Alphonso.jpg</image:loc>
+      <image:title>Premium Ratnagiri and Devgad Alphonso mangoes</image:title>
+    </image:image>
+  </url>
+</urlset>

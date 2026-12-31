@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  background-color: #FAF7F2;
+  color: #1E293B;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #091410;
+    color: #F1F5F9;
+  }
+}
+
+.font-display {
+  font-family: 'Titan One', 'Poppins', sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: 0.01em;
+}
+
+.hero-gradient {
+  background: linear-gradient(105deg, rgba(12, 38, 29, 0.92) 0%, rgba(19, 56, 44, 0.78) 52%, rgba(12, 38, 29, 0.35) 100%);
+}
+
+@media (max-width: 768px) {
+  .hero-gradient {
+    background: linear-gradient(180deg, rgba(12, 38, 29, 0.88) 0%, rgba(19, 56, 44, 0.85) 100%);
+  }
+}

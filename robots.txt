@@ -1,0 +1,42 @@
+User-agent: *
+Allow: /
+Disallow: /Print.html
+
+# Explicitly welcome AI search & retrieval crawlers
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /Print.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /Print.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /Print.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /Print.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /Print.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /Print.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /Print.html
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /Print.html
+
+User-agent: bingbot
+Allow: /
+Disallow: /Print.html
+
+Sitemap: https://jamiatmaljagatram.com/sitemap.xml
